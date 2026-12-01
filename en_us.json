@@ -1,0 +1,8 @@
+{
+  "key.categories.visiblehands": "Visible Hands",
+  "key.visiblehands.toggle": "Toggle visible hands",
+  "key.visiblehands.reload": "Reload config",
+  "message.visiblehands.enabled": "Visible Hands: ON",
+  "message.visiblehands.disabled": "Visible Hands: OFF",
+  "message.visiblehands.reloaded": "Visible Hands: config reloaded"
+}

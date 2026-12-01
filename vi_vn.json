@@ -1,0 +1,8 @@
+{
+  "key.categories.visiblehands": "Visible Hands",
+  "key.visiblehands.toggle": "Bật/tắt hiện tay",
+  "key.visiblehands.reload": "Tải lại cấu hình",
+  "message.visiblehands.enabled": "Visible Hands: BẬT",
+  "message.visiblehands.disabled": "Visible Hands: TẮT",
+  "message.visiblehands.reloaded": "Visible Hands: đã tải lại cấu hình"
+}
